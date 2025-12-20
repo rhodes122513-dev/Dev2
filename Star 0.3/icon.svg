@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#1a1a2e"/>
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#4a9eff" stroke-width="2"/>
+  <circle cx="64" cy="64" r="35" fill="none" stroke="#4a9eff" stroke-width="1"/>
+  <circle cx="64" cy="64" r="20" fill="none" stroke="#4a9eff" stroke-width="1"/>
+  <!-- Star -->
+  <circle cx="64" cy="64" r="8" fill="#ffff44"/>
+  <!-- Planets -->
+  <circle cx="84" cy="64" r="4" fill="#44ff44"/>
+  <circle cx="44" cy="64" r="3" fill="#ff8844"/>
+  <circle cx="64" cy="34" r="5" fill="#4488ff"/>
+  <circle cx="64" cy="94" r="4" fill="#888888"/>
+  <!-- Text -->
+  <text x="64" y="120" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="10">GALACTIC</text>
+</svg>

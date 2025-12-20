@@ -1,0 +1,30 @@
+[gd_scene load_steps=7 format=3 uid="uid://main_scene"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/game_renderer.gd" id="2_renderer"]
+[ext_resource type="Script" path="res://scripts/cp437_terminal.gd" id="3_terminal"]
+[ext_resource type="Script" path="res://scripts/input_handler.gd" id="4_input"]
+[ext_resource type="Script" path="res://scripts/galaxy_generator.gd" id="5_galaxy"]
+[ext_resource type="Script" path="res://scripts/game_logic.gd" id="6_logic"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="GameRenderer" type="Node2D" parent="."]
+script = ExtResource("2_renderer")
+
+[node name="CP437Terminal" type="Node2D" parent="GameRenderer"]
+script = ExtResource("3_terminal")
+char_width = 16
+char_height = 16
+screen_chars_x = 100
+screen_chars_y = 38
+
+[node name="InputHandler" type="Node" parent="."]
+script = ExtResource("4_input")
+
+[node name="GalaxyGenerator" type="Node" parent="."]
+script = ExtResource("5_galaxy")
+
+[node name="GameLogic" type="Node" parent="."]
+script = ExtResource("6_logic")
